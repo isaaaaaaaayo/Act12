@@ -1,0 +1,99 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F7F4;
+    background-image: url('../images/fondo.jpg');
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #f1b5c3;
+    color: rgb(255, 255, 255);
+    font-size: xx-large;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 15px;
+    margin-top: 35px;
+}
+
+.decorativa {
+    position: absolute;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+
+.acciones {
+    width: 40%;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-left: 5px solid #a8c3a0;
+    margin-left: 50px;
+}
+
+.acciones h2 {
+    color: #6E8B6F;
+}
+
+input {
+    width: 25%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid #A8C3A3;
+    border-radius: 5px;
+}
+
+button {
+    width: 25%;
+    padding: 10px;
+    background-color: #91b993;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a8c3a0;
+}
+
+
+.info {
+    width: 50%;
+}
+
+.ticket, .historial, .total {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-right: 50px;
+}
+
+.ticket {
+    border-left: 5px solid #F7C9D4;
+}
+
+.historial {
+    border-left: 5px solid #A8C3A3;
+}
+
+.total {
+    text-align: center;
+    background: #f1b5c3;
+    color: white;
+    font-size: xx-large;
+}

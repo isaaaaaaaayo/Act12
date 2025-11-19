@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancía Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1> Alcancía Digital</h1>
+    </header>
+
+    <main class="container">
+
+        
+        <section class="acciones">
+
+            <h2>Agregar dinero</h2>
+            <input type="text" id="cantidadAgregar" placeholder="Ingresa cantidad a ahorrar">
+            <button onclick="agregarDinero()">Ingresar</button>
+
+            <h2>Retirar dinero</h2>
+            <input type="text" id="cantidadRetirar" placeholder="Ingresa cantidad a retirar">
+            <button onclick="retirarDinero()">Retirar</button>
+            <br>
+            <img src="images/Pochacco_Sanrio.webp" class="decorativa" alt="pochaco">
+
+        </section>
+
+        
+        <section class="info">
+
+            <div class="ticket">
+                <h3>Ticket</h3>
+                <p>Tu movimiento fue:</p>
+                <p id="ticketDetalle">Aún no hay movimientos.</p>
+            </div>
+
+            <div class="historial">
+                <h3> Historial de movimientos</h3>
+                <ul id="listaMovimientos"></ul>
+            </div>
+
+            <div class="total">
+                <h3>Total: <span id="total">0</span> pesos</h3>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/myScript.js"></script>
+</body>
+</html>
